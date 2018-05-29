@@ -3,4 +3,4 @@ Welcome to the WebProject1001 wiki!
 
 
 
-<h1> Welcome to my git hub </h1>
+<h1> Welcome to my github Project</h1>
